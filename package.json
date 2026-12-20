@@ -1,0 +1,52 @@
+{
+  "name": "dsh-pet-position-memory",
+  "version": "1.0.0",
+  "description": "让 dsh-pet 桌宠记住上次拖到的位置，重启 DSH 后回到原位；不改 dsh-pet 本体配置。 / Remember where you dragged your dsh-pet desktop pet and restore it after restart.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./patcher.js": "./lib/patcher.js",
+    "./patches.js": "./lib/patches.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh-pet",
+    "desktop-pet",
+    "position",
+    "memory"
+  ],
+  "homepage": "https://github.com/seashell666/dsh-pet-position-memory#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seashell666/dsh-pet-position-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seashell666/dsh-pet-position-memory/issues"
+  },
+  "author": "seashell666",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.3.0-rc.4": "compatible"
+      }
+    }
+  }
+}
